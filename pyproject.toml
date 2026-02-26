@@ -20,7 +20,7 @@ seaborn = "^0.12.0"
 pandasai = "^3.0.0"
 pandasai-litellm = "^0.0.1"
 python-dotenv = "^1.0.0"
-pandasai-sql = "^0.1.7"
+pandasai-sql = {extras = ["postgres"], version = "^0.1.7"}
 
 
 [tool.poetry.group.dev.dependencies]
